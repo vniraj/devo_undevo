@@ -306,15 +306,4 @@ class Algorithm:
             i += 1
         for stock in self.active_investments:
             stock.undevote()
-        
-
-        
-        
-
-    
-
-    
-
-
-
-        
+        self.active_investments = []
