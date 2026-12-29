@@ -1,0 +1,10 @@
+# Downloaded market data (large, and not ours to redistribute)
+*.pkl
+
+# Credentials
+.env
+*.env
+
+__pycache__/
+.pytest_cache/
+.ipynb_checkpoints/
