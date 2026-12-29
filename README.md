@@ -36,26 +36,6 @@ At 5 minutes it also loses about 3% with no trading costs at all. Two days is fa
 test to judge the idea, but nothing here suggests an edge. An early version of the backtest
 showed an 11% profit, which came from ignoring costs and from flaws such as using future prices.
 
-## Setup
-
-Needs Python 3.9 or later.
-
-```
-pip install numpy pandas dill kiteconnect jupyter pytest
-```
-
-Market data isn't included, so to run a backtest you need a Kite Connect app with access to
-historical data. Set your credentials as environment variables, and never put them in the code
-or the notebook:
-
-```
-KITE_API_KEY=...
-KITE_API_SECRET=...
-```
-
-Then follow `main.ipynb`, which logs in, downloads the data to `kite_history.pkl` and runs a
-backtest. Downloading takes at least 10 minutes for the full list of stocks.
-
 ## Running a backtest
 
 Once `kite_history.pkl` exists:
